@@ -1,0 +1,36 @@
+﻿Funktion;CC;Wertebereich;Anmerkung
+Master Volume;7;0–127 → 0–100 %;
+Master Tone Balance;86;"0–127 → 0–100 %; kein Panorama";
+Tambourine Level;89;0–127 → 0–100 %;
+Quijada Level;90;0–127 → 0–100 %;
+Guiro Level;77;0–127 → 0–100 %;
+Original Section A/B;78;0–63 = A, 64–127 = B;
+ORIG / EXT Mode;;0–63 = ORIG, 64–127 = EXT;kein midi cc
+Instrument Select;14;"14 Instrumente; siehe Instrumente";
+Pitch;106;−12 bis +12 Halbtöne;
+Decay;109;50–150 %;
+Drive;110;50–150 %;
+Tone;111;−12 bis +12 Halbtöne;
+Click;112;0–150 %;
+Body;115;0–150 %;
+Rate;118;50–150 %;
+Jitter;119;0–150 %;
+Level;75;0–150 %;
+Pan;76;0 links, 64 Mitte, 127 rechts;
+Tempo;28;20–300 BPM;
+Pattern Chain;52;0–42 OFF, 43–85 AB, 86–127 ABCD;
+Swing;29;0–45 %;
+Variation A–D;104;Direkte Werte 0, 1, 2, 3;
+Mute;102;"Steigende Flanke ab 64; ausgewähltes Instrument";
+Solo;103;"Steigende Flanke ab 64; ausgewähltes Instrument";
+Start / Stop;105;0–63 STOP, 64–127 START;
+REC ARM;;Steigende Flanke ab 64;kein midi cc
+Delay Mix;20;0–100 %;
+Delay Time;22;20–500 ms;cc werte von 4 bis 105
+Delay Feedback;23;0–85 %;
+Phaser Mix;30;0–100 %;
+Phaser Rate;24;0–100 (ca. 0,1–4,1 Hz);
+Reverb Mix;26;0–100 %;cc werte von 4 bis 105
+Bank Select;32;"Nur 0, 1, 2; siehe PC-Bänke";
+Panic;120;Stop und Stille;
+Stop mit Ausklängen;123;"Neu: Stop ohne neue Trigger; V0.8B: Panic";
