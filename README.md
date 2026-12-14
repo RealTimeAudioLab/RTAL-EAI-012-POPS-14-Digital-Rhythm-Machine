@@ -12,9 +12,7 @@ POPS-14 is an independent digital rhythm machine without sample playback. The or
 
 ## Sound demo
 
-[![POPS-14 sound demo](images/RTAL_POPS-14_Startbild.jpg)](demo/RTAL_POPS-14_Sound_Demo.mp4)
-
-[Open or download the MP4](demo/RTAL_POPS-14_Sound_Demo.mp4) – 58.9 seconds, original supplied file. GitHub may show a preview or download depending on interface; autoplay/loop is not guaranteed.
+https://github.com/user-attachments/assets/2e063027-572f-40dd-8683-ea965b398fb6
 
 ## Downloads and documentation
 
